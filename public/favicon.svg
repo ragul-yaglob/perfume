@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="12" fill="#080808" />
+  <rect x="2" y="2" width="60" height="60" rx="10" fill="none" stroke="#D6B477" stroke-width="1" stroke-opacity="0.3" />
+  <path d="M32 10 L48 26 L48 48 L16 48 L16 26 Z" fill="none" stroke="#D6B477" stroke-width="1.2" stroke-opacity="0.6" />
+  <!-- Monogram A -->
+  <path d="M32 18 L22 42 L26.5 42 L28.8 36.5 L35.2 36.5 L37.5 42 L42 42 Z M30.2 33 L32 28.5 L33.8 33 Z" fill="#D6B477" />
+  <!-- Small diamond crest at top -->
+  <polygon points="32,13 34,15.5 32,18 30,15.5" fill="#E8CF9E" />
+</svg>
